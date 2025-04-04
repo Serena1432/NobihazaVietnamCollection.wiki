@@ -32,7 +32,7 @@ If you're running on Wayland the GUI installer may not be shown as the image bel
 
 You can download the source code either by cloning the repository or download the latest `.zip` file:
 
-### Clone the repository
+### Cloning from git
 
 `git` is required. Make sure `/opt/lampp/htdocs` is deleted before cloning.
 
@@ -43,7 +43,7 @@ git clone https://github.com/Serena1432/NobihazaVietnamCollection.git /opt/lampp
 chmod -R 755 /opt/lampp/htdocs
 ```
 
-### Download the latest `.zip` file
+### Downloading the latest `.zip` file
 
 ```sh
 # Download the latest source code as .zip
