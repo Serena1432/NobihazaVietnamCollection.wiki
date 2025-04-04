@@ -2,4 +2,4 @@
 
 - [Roadmap](Roadmap)
 - [Installation](Installation)
-  - [Linux](Linux%20installation)
+  - [Linux](Linux_installation)
