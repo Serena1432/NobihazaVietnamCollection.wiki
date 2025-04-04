@@ -12,6 +12,6 @@ Fortunately, I have two laptops running both 3 major OSes: Windows, macOS and Li
 
 ## Select your Operating System
 
-* [Windows](Windows%20installation)
-* [macOS](macOS%20installation)
-* [Linux](Linux%20installation)
+* [Windows](Windows-installation)
+* [macOS](macOS-installation)
+* [Linux](Linux-installation)
