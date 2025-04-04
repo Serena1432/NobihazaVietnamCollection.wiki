@@ -46,7 +46,7 @@ Contains all changelogs for the game that were added by the uploader.
 
 ![image](https://github.com/user-attachments/assets/1b4530b2-fa32-4486-a970-eaae2bcdf31f)
 
-Contains all of the screenshots provided by the uploader.
+Contains all of the screenshots provided by the uploader. Click one of the screenshots will open the original file in a new tab.
 
 ## Download section
 
