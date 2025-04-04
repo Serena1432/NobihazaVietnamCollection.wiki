@@ -14,7 +14,9 @@
 chmod +x xampp-linux-x64-X.X.XX-0-installer.run    # Replace X.X.XX with your downloaded version
 ```
 
-* Run the executable file. Root access is required. If you're running on Wayland the GUI installer may not be shown as the image below, but you can still use the command-line installer to install the application:
+* Run the executable file. Root access is required.
+
+If you're running on Wayland the GUI installer may not be shown as the image below, but you can still use the command-line installer to install the application:
 
 ![image](https://github.com/user-attachments/assets/8f735d3f-73f0-4186-9c9d-4cdf90505871)
 
