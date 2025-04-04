@@ -9,3 +9,4 @@
 - [Usage](Usage)
   - [Homepage structure](Homepage-structure)
   - [Game repository](Game-repository)
+  - [Game information](Game-information)
