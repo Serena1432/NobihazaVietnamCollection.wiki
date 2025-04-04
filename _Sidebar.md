@@ -6,3 +6,5 @@
   - [macOS](macOS-installation)
   - [Linux](Linux-installation)
 - [Configuration](Configuration)
+- [Usage](Usage)
+  - [Homepage structure](Homepage-structure)
