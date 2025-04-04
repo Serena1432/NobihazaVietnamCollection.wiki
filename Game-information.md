@@ -26,7 +26,7 @@ Contains the game information and game files that you can download.
 
 - **Phê duyệt (Approve) / Ẩn (Hide)** - See [Game management#Approving games](Game-management#approving-games) for more information.
 - **Chỉnh sửa (Edit)** - Will redirect you to the game editing page.
-- **Chuyển quyền quản lý (Transfer management)** - [Transfer your uploaded game to be managed by another account](Game-management#transferring-games)
+- **Chuyển quyền quản lý (Transfer management)** - [Transfer your uploaded game to be managed by another account](Game-management#transferring-games).
 - **Thêm vào mục Tiêu điểm (Add to Featured)** - Add the game to the Featured games section at the homepage.
 - **Xóa (Delete)** - Self-explanatory.
 
