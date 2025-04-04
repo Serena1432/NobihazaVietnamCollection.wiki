@@ -8,3 +8,4 @@
 - [Configuration](Configuration)
 - [Usage](Usage)
   - [Homepage structure](Homepage-structure)
+  - [Game repository](Game-repository)
