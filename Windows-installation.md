@@ -4,7 +4,7 @@
 
 ![image](https://github.com/user-attachments/assets/539edb71-d896-415d-97ba-5ebf7a9479e6)
 
-* Download the `xampp-windows-x64-X.X.XX-0-VS16-installer.exe` (the highlighted file).
+* Download the `xampp-windows-x64-X.X.XX-0-VS16-installer.exe` (like the highlighted file).
 
 ![image](https://github.com/user-attachments/assets/2e33aea8-0ab3-4b5d-8311-0a00ec625b50)
 
