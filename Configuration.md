@@ -146,3 +146,9 @@ The default type is `2`, but you can set the `DOWNLOAD_TYPE` variable to one of 
 | Property | Type | Description |
 | --- | --- | --- |
 | `allowed_mentions` | `array(string => array)` | List of roles/members the webhook will mention for each message. See [this page](https://discord.com/developers/docs/resources/message#allowed-mentions-object) for more information. |
+
+## Visiting the website
+
+After completing the configuration, go to `http://127.0.0.1` (or your domain if you're using a public domain server). If you can see the website with no games like the image below, that means the configuration is successful.
+
+![image](https://github.com/user-attachments/assets/b8bfd070-6710-4acb-9134-84d70df0a920)
