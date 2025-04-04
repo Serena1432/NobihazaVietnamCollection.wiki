@@ -56,6 +56,14 @@ mv /opt/lampp/htdocs/NobihazaVietnamCollection-main/* /opt/lampp/htdocs
 chmod -R 755 /opt/lampp/htdocs
 ```
 
+## Starting XAMPP
+
+Root access is required.
+
+```sh
+/opt/lampp/xampp start
+```
+
 ## Configuration
 
 After the installation is done, head to the [Configuration](Configuration) page.
