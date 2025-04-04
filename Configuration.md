@@ -118,3 +118,31 @@ Currently this website provides two download types:
 * `2`: Redirect the download URL to the original file URL. This will consume less memory, but the downloaded file name will be a bunch of meaningless text representing the file ID.
 
 The default type is `2`, but you can set the `DOWNLOAD_TYPE` variable to one of these two download types. This can be changed in the future.
+
+## Configuring webhooks
+
+**If you don't use any of the webhooks listed above, you can create an empty `webhook_config.php` file instead.**
+
+* Rename `webhook_config.sample.php` to `webhook_config.php`.
+
+* Open that renamed `webhook_config.php` using your preferred text editor.
+
+![image](https://github.com/user-attachments/assets/7c6e9ef9-dfb2-4e49-a4ca-20e252950902)
+
+### `new_game` webhook
+
+| Property | Type | Description |
+| --- | --- | --- |
+| `threads` | `boolean` | Is the target a forum channel? |
+| `allowed_mentions` | `array(string => array)` | List of roles/members the webhook will mention for each message. See [this page](https://discord.com/developers/docs/resources/message#allowed-mentions-object) for more information. |
+| `tags` | `array(string => array)` | List of Discord tag IDs to be assigned for each category. |
+| `tags.engine` | `array(int => string)` | Discord tag IDs to be assigned for each game engine.<br>`ENGINE_RM2K`: RPG Maker 2000<br>`ENGINE_RGSS`: RPG Maker XP/VX/VX Ace<br>`ENGINE_RPGMV`: RPG Maker MV<br>`ENGINE_OTHER`: Other game engines |
+| `tags.language` | `array(int => string)` | Discord tag IDs to be assigned for each language.<br>`LANGUAGE_VIETNAMESE`: Vietnamese<br>`LANGUAGE_ENGLISH`: English<br>`LANGUAGE_JAPANESE`: Japanese<br>`LANGUAGE_CHINESE`: Chinese<br>`LANGUAGE_OTHER`: Other languages<br>`LANGUAGE_MULTIPLE`: Multiple languages |
+| `tags.os` | `array(string => string)` | Discord tag IDs to be assigned for each supported OS.<br>`"pc"`: Support PC devices<br>`"mobile"`: Support mobile devices |
+| `tags.tags` | `array(string => string)` | Discord tag IDs to be assigned for each custom tag.<br>You need to assign them yourself, which each respective tag ID for each custom game tag. |
+
+### `moderation` webhook
+
+| Property | Type | Description |
+| --- | --- | --- |
+| `allowed_mentions` | `array(string => array)` | List of roles/members the webhook will mention for each message. See [this page](https://discord.com/developers/docs/resources/message#allowed-mentions-object) for more information. |
