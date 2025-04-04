@@ -10,3 +10,4 @@
   - [Homepage structure](Homepage-structure)
   - [Game repository](Game-repository)
   - [Game information](Game-information)
+  - [Creating an account](Creating-an-account)
