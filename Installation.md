@@ -14,3 +14,4 @@ Fortunately, I have two laptops running both 3 major OSes: Windows, macOS and Li
 
 * [Windows](Windows%20installation)
 * [macOS](macOS%20installation)
+* [Linux](Linux%20installation)
