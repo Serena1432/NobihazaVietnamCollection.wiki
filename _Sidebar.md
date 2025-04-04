@@ -5,3 +5,4 @@
   - [Windows](Windows-installation)
   - [macOS](macOS-installation)
   - [Linux](Linux-installation)
+- [Configuration](Configuration)
